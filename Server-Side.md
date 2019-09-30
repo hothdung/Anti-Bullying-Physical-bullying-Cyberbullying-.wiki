@@ -20,7 +20,7 @@ Server side documentation
 ## Mysql description
 - DB name: ab_db
 - Table name: activity_data
-    - Table description
+    - Table description (TBD)
 
 | _id (pk) | test |
 |------------|------------|
