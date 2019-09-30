@@ -21,6 +21,7 @@ Server side documentation
 - DB name: ab_db
 - Table name: activity_data
     - Table description
-    | _id (pk) | test |
+
+| _id (pk) | test |
 |------------|------------|
 | int (auto incremental) | varchar(not null) |
